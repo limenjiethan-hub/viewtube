@@ -1,6 +1,6 @@
 {
-  "name": "ViewTube",
-  "short_name": "ViewTube",
+  "name": "InfernoTube",
+  "short_name": "InfernoTube",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
